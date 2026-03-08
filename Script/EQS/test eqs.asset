@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73aa78cd7a6c42ca84fe011d7f24e3dd, type: 3}
+  m_Name: test eqs
+  m_EditorClassIdentifier: IAUS::DreamersIncStudio.IAUS.EQS.EnvironmentQueryAsset
+  generator: {fileID: 11400000, guid: 83871181e572c435a87211a1dda074d6, type: 2}
+  tests:
+  - {fileID: 11400000, guid: d3099f21970c0a34f9b08ab161162704, type: 2}
+  - {fileID: 11400000, guid: d3099f21970c0a34f9b08ab161162704, type: 2}
+  - {fileID: 11400000, guid: d3099f21970c0a34f9b08ab161162704, type: 2}
+  agentStrategy: 0
+  waitDuration: 1
+  runOnce: 0
